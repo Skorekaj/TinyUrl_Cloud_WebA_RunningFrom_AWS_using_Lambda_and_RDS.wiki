@@ -1,4 +1,4 @@
-## TinyUrl - On-Prem Web App
+## TinyUrl Cloud Web App.
 
 
 ![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
