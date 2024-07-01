@@ -10,7 +10,7 @@ From this:
 (https://aws.amazon.com/lightsail/?trk=ce1f55b8-6da8-4aa2-af36-3f11e9a449ae&sc_channel=ps&ef_id=Cj0KCQjwj9-zBhDyARIsAERjds3zRvfOF4yy732JVpa6TR30L43zxiCYHzgBMP_d5Rgk9QVlbYRKcSYaAnhYEALw_wcB:G:s&s_kwcid=AL!4422!3!433803620870!e!!g!!aws%20free%20tier!9762827897!98496538463&gclid=Cj0KCQjwj9-zBhDyARIsAERjds3zRvfOF4yy732JVpa6TR30L43zxiCYHzgBMP_d5Rgk9QVlbYRKcSYaAnhYEALw_wcB)
 
 To something like this:<br>
-(iny/?e4r5t)<br>
+(tiny/?e4r5t)<br>
 
 
 
